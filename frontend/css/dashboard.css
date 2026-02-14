@@ -1,0 +1,192 @@
+/* ============================================
+   DASHBOARD STYLES - Admin access & dashboards
+   ============================================ */
+
+/* Admin dashboard access grid (choose Hospital vs Blood Bank) */
+.dashboard-access-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.dashboard-access-card {
+    display: block;
+    background: var(--white);
+    padding: 32px 24px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    text-decoration: none;
+    color: var(--text-dark);
+    border: 3px solid transparent;
+    transition: all 0.25s ease;
+    text-align: center;
+}
+
+.dashboard-access-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.dashboard-card-hospital {
+    border-color: #0d6efd;
+    background: linear-gradient(to bottom, #f0f7ff 0%, var(--white) 30%);
+}
+
+.dashboard-card-hospital:hover {
+    border-color: #0d6efd;
+    box-shadow: 0 8px 20px rgba(13, 110, 253, 0.2);
+}
+
+.dashboard-card-bloodbank {
+    border-color: #dc3545;
+    background: linear-gradient(to bottom, #fff5f5 0%, var(--white) 30%);
+}
+
+.dashboard-card-bloodbank:hover {
+    border-color: #dc3545;
+    box-shadow: 0 8px 20px rgba(220, 53, 69, 0.2);
+}
+
+.dashboard-access-card .card-icon {
+    font-size: 3rem;
+    margin-bottom: 16px;
+}
+
+.dashboard-access-card h2 {
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+    color: var(--text-dark);
+}
+
+.dashboard-access-card p {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.dashboard-access-card .card-cta {
+    display: inline-block;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--primary-blue);
+}
+
+.dashboard-card-bloodbank .card-cta {
+    color: var(--primary-red);
+}
+
+/* Dashboard container (inside Hospital / Blood Bank dashboards) */
+.dashboard-container {
+    background: var(--white);
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.dashboard-container .dashboard-form h2 {
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+    color: var(--text-dark);
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border-gray);
+}
+
+/* Back to admin dashboard link on login/dashboard pages */
+.nav-admin {
+    margin-bottom: 12px;
+}
+
+.nav-admin a {
+    color: var(--primary-blue);
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.nav-admin a:hover {
+    text-decoration: underline;
+}
+
+.demo-hint {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    margin-top: 12px;
+    margin-bottom: 16px;
+    padding: 10px;
+    background: var(--light-gray);
+    border-radius: 6px;
+    border-left: 3px solid var(--primary-blue);
+}
+
+.demo-hint strong {
+    color: var(--text-dark);
+}
+
+.header-with-nav .header h1 {
+    margin-bottom: 4px;
+}
+
+/* Dashboard summary data section */
+.dashboard-summary {
+    margin-bottom: 28px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border-gray);
+}
+
+.dashboard-summary h2 {
+    font-size: 1.1rem;
+    color: var(--text-dark);
+    margin-bottom: 16px;
+    padding: 0;
+    border: none;
+}
+
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 12px;
+}
+
+.summary-card {
+    background: var(--light-gray);
+    padding: 16px;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid var(--border-gray);
+}
+
+.summary-card .summary-value {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-blue);
+    margin-bottom: 4px;
+}
+
+.summary-card .summary-label {
+    font-size: 0.85rem;
+    color: var(--text-light);
+}
+
+.summary-card-contact .summary-value {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.summary-cards-blood .summary-card .summary-value {
+    color: var(--primary-red);
+}
+
+.summary-contact {
+    margin-top: 12px;
+    font-size: 0.95rem;
+    color: var(--text-dark);
+}
+
+.summary-contact strong {
+    margin-right: 6px;
+}

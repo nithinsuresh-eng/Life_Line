@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Admin Dashboard</title>
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="stylesheet" href="../../css/responsive.css">
+    <link rel="stylesheet" href="../../css/dashboard.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header header-with-nav">
+            <div class="nav-admin"><a href="../dashboard.html">← Admin Dashboard</a> &nbsp;|&nbsp; <a href="../../index.html">Home</a></div>
+            <h1>🏥 Hospital Admin Dashboard</h1>
+            <div class="header-actions">
+                <span id="hospitalName" class="hospital-name"></span>
+                <button id="logoutBtn" class="btn-logout">Logout</button>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="dashboard-container">
+                <div class="last-updated">
+                    <p>Last Updated: <span id="lastUpdated">--</span></p>
+                </div>
+
+                <section class="dashboard-summary">
+                    <h2>Current availability</h2>
+                    <div class="summary-cards">
+                        <div class="summary-card">
+                            <span class="summary-value" id="summaryIcu">--</span>
+                            <span class="summary-label">ICU Beds</span>
+                        </div>
+                        <div class="summary-card">
+                            <span class="summary-value" id="summaryOxygen">--</span>
+                            <span class="summary-label">Oxygen Beds</span>
+                        </div>
+                        <div class="summary-card">
+                            <span class="summary-value" id="summaryGeneral">--</span>
+                            <span class="summary-label">General Beds</span>
+                        </div>
+                        <div class="summary-card summary-card-contact">
+                            <span class="summary-value" id="summaryContact">--</span>
+                            <span class="summary-label">Contact</span>
+                        </div>
+                    </div>
+                </section>
+
+                <form id="hospitalUpdateForm" class="dashboard-form">
+                    <div class="form-group">
+                        <label for="icuBeds">ICU Beds Available:</label>
+                        <input type="number" id="icuBeds" name="icuBeds" min="0" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="oxygenBeds">Oxygen Beds Available:</label>
+                        <input type="number" id="oxygenBeds" name="oxygenBeds" min="0" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="generalBeds">General Beds Available:</label>
+                        <input type="number" id="generalBeds" name="generalBeds" min="0" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact">Contact Number:</label>
+                        <input type="tel" id="contact" name="contact" pattern="[0-9]{10}" required>
+                    </div>
+
+                    <div id="updateError" class="error-message" style="display: none;"></div>
+                    <div id="updateSuccess" class="success-message" style="display: none;"></div>
+
+                    <button type="submit" class="btn-primary">Update Availability</button>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <script src="../../js/utils.js"></script>
+    <script src="../../js/api.js"></script>
+    <script src="../../js/hospital-admin/dashboard.js"></script>
+</body>
+</html>

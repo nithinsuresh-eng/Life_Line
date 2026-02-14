@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Admin Login</title>
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="stylesheet" href="../../css/responsive.css">
+    <link rel="stylesheet" href="../../css/dashboard.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="nav-admin"><a href="../dashboard.html">← Admin Dashboard</a> &nbsp;|&nbsp; <a href="../../index.html">Home</a></div>
+            <h1>🏥 Hospital Admin Login</h1>
+            <p class="subtitle">Sign in to update ICU, oxygen, and general bed availability</p>
+        </header>
+
+        <main class="main-content">
+            <div class="login-form-container">
+                <form id="hospitalLoginForm" class="login-form">
+                    <div class="form-group">
+                        <label for="hospitalId">Hospital ID:</label>
+                        <input type="text" id="hospitalId" name="hospitalId" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+
+                    <div id="loginError" class="error-message" style="display: none;"></div>
+
+                    <p class="demo-hint">Demo: use any Hospital ID and password <strong>demo</strong> (e.g. hospital1 / demo)</p>
+
+                    <button type="submit" class="btn-primary">Login</button>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <script src="../../js/utils.js"></script>
+    <script src="../../js/api.js"></script>
+    <script src="../../js/hospital-admin/login.js"></script>
+</body>
+</html>

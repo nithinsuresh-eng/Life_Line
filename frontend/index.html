@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Hospital & Blood Availability System</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🏥 Emergency Hospital & Blood Availability</h1>
+            <p class="subtitle">Find ICU beds and blood units instantly</p>
+        </header>
+
+        <main class="main-content">
+            <!-- Emergency ICU Button -->
+            <section class="emergency-section">
+                <a href="pages/emergency-icu.html" class="btn-emergency">
+                    🚨 FIND NEAREST ICU NOW
+                </a>
+            </section>
+
+            <!-- Blood Search Section -->
+            <section class="blood-search-section">
+                <h2>🩸 Search Blood Availability</h2>
+                <div class="blood-group-selector">
+                    <label for="bloodGroup">Select Blood Group:</label>
+                    <select id="bloodGroup" class="select-blood-group">
+                        <option value="">-- Select Blood Group --</option>
+                        <option value="A+">A+</option>
+                        <option value="A-">A-</option>
+                        <option value="B+">B+</option>
+                        <option value="B-">B-</option>
+                        <option value="O+">O+</option>
+                        <option value="O-">O-</option>
+                        <option value="AB+">AB+</option>
+                        <option value="AB-">AB-</option>
+                    </select>
+                    <button id="searchBloodBtn" class="btn-search">Search Blood Banks</button>
+                </div>
+            </section>
+
+            <!-- Admin Dashboard Access -->
+            <section class="admin-links">
+                <h3>Admin Access</h3>
+                <p class="admin-hint">Hospital and Blood Bank staff can update availability from the admin dashboard.</p>
+                <div class="admin-buttons">
+                    <a href="pages/dashboard.html" class="btn-admin btn-admin-primary">Open Admin Dashboard</a>
+                </div>
+                <div class="admin-quick-links">
+                    <a href="pages/hospital/login.html" class="link-quiet">Hospital Login</a>
+                    <span class="separator">|</span>
+                    <a href="pages/bloodbank/login.html" class="link-quiet">Blood Bank Login</a>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2026 Emergency Hospital & Blood Availability System</p>
+        </footer>
+    </div>
+
+    <script src="js/utils.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/public/homepage.js"></script>
+</body>
+</html>

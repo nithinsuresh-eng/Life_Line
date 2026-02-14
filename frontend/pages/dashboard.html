@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Hospital & Blood Bank Access</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <a href="../index.html" class="back-link">← Back to Home</a>
+            <h1>🔐 Admin Dashboard</h1>
+            <p class="subtitle">Choose your admin access type</p>
+        </header>
+
+        <main class="main-content">
+            <div class="dashboard-access-grid">
+                <!-- Hospital Admin Access -->
+                <a href="hospital/login.html" class="dashboard-access-card dashboard-card-hospital">
+                    <div class="card-icon">🏥</div>
+                    <h2>Hospital Admin</h2>
+                    <p>Update ICU beds, oxygen beds, general beds, and contact information for your hospital.</p>
+                    <span class="card-cta">Login to Hospital Dashboard →</span>
+                </a>
+
+                <!-- Blood Bank Admin Access -->
+                <a href="bloodbank/login.html" class="dashboard-access-card dashboard-card-bloodbank">
+                    <div class="card-icon">🩸</div>
+                    <h2>Blood Bank Admin</h2>
+                    <p>Update blood group availability (A+, A-, B+, B-, O+, O-, AB+, AB-) and contact details.</p>
+                    <span class="card-cta">Login to Blood Bank Dashboard →</span>
+                </a>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2026 Emergency Hospital & Blood Availability System</p>
+        </footer>
+    </div>
+</body>
+</html>
