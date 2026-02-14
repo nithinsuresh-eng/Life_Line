@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood Availability Search</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <a href="../index.html" class="back-link">← Back to Home</a>
+            <h1>🩸 Blood Availability Search</h1>
+            <p class="subtitle" id="bloodGroupDisplay">Searching for blood...</p>
+        </header>
+
+        <main class="main-content">
+            <div id="loadingIndicator" class="loading">
+                <p>Searching blood banks...</p>
+            </div>
+
+            <div id="errorMessage" class="error-message" style="display: none;"></div>
+
+            <div id="bloodBanksList" class="bloodbanks-list">
+                <!-- Blood bank cards will be inserted here -->
+            </div>
+
+            <div id="noResults" class="no-results" style="display: none;">
+                <p>No blood banks found with available units.</p>
+                <p>Please try a different blood group or contact emergency services.</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="../js/utils.js"></script>
+    <script src="../js/api.js"></script>
+    <script src="../js/public/blood-search.js"></script>
+</body>
+</html>

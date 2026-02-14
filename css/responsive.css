@@ -1,0 +1,85 @@
+/* ============================================
+   RESPONSIVE STYLES - Mobile First Approach
+   ============================================ */
+
+/* Mobile devices (default - already mobile-first) */
+@media (max-width: 576px) {
+    .container {
+        padding: 15px;
+    }
+
+    .header h1 {
+        font-size: 1.5rem;
+    }
+
+    .btn-emergency {
+        padding: 20px 30px;
+        font-size: 1.2rem;
+    }
+
+    .blood-group-selector {
+        flex-direction: column;
+    }
+
+    .admin-buttons {
+        flex-direction: column;
+    }
+
+    .btn-admin {
+        width: 100%;
+    }
+
+    .blood-units-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .header-actions {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+
+    .info-item {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+
+/* Tablets */
+@media (min-width: 577px) and (max-width: 768px) {
+    .header h1 {
+        font-size: 1.75rem;
+    }
+
+    .btn-emergency {
+        font-size: 1.3rem;
+    }
+
+    .blood-units-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Desktop */
+@media (min-width: 769px) {
+    .header h1 {
+        font-size: 2rem;
+    }
+
+    .hospitals-list,
+    .bloodbanks-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .blood-units-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* Large Desktop */
+@media (min-width: 1200px) {
+    .hospitals-list,
+    .bloodbanks-list {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

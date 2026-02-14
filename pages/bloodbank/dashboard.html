@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood Bank Admin Dashboard</title>
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="stylesheet" href="../../css/responsive.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🩸 Blood Bank Admin Dashboard</h1>
+            <div class="header-actions">
+                <span id="bloodBankName" class="bloodbank-name"></span>
+                <button id="logoutBtn" class="btn-logout">Logout</button>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="dashboard-container">
+                <div class="last-updated">
+                    <p>Last Updated: <span id="lastUpdated">--</span></p>
+                </div>
+
+                <form id="bloodBankUpdateForm" class="dashboard-form">
+                    <h2>Blood Units Available</h2>
+                    
+                    <div class="blood-units-grid">
+                        <div class="form-group">
+                            <label for="aPositive">A+ Units:</label>
+                            <input type="number" id="aPositive" name="aPositive" min="0" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="aNegative">A- Units:</label>
+                            <input type="number" id="aNegative" name="aNegative" min="0" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="bPositive">B+ Units:</label>
+                            <input type="number" id="bPositive" name="bPositive" min="0" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="bNegative">B- Units:</label>
+                            <input type="number" id="bNegative" name="bNegative" min="0" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="oPositive">O+ Units:</label>
+                            <input type="number" id="oPositive" name="oPositive" min="0" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="oNegative">O- Units:</label>
+                            <input type="number" id="oNegative" name="oNegative" min="0" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="abPositive">AB+ Units:</label>
+                            <input type="number" id="abPositive" name="abPositive" min="0" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="abNegative">AB- Units:</label>
+                            <input type="number" id="abNegative" name="abNegative" min="0" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact">Contact Number:</label>
+                        <input type="tel" id="contact" name="contact" pattern="[0-9]{10}" required>
+                    </div>
+
+                    <div id="updateError" class="error-message" style="display: none;"></div>
+                    <div id="updateSuccess" class="success-message" style="display: none;"></div>
+
+                    <button type="submit" class="btn-primary">Update Blood Availability</button>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <script src="../../js/utils.js"></script>
+    <script src="../../js/api.js"></script>
+    <script src="../../js/bloodbank-admin/dashboard.js"></script>
+</body>
+</html>
